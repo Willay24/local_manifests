@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+
+  <!-- Remotes -->
+  <remote name="evox-devices" fetch="https://github.com/Evolution-X-Devices" />
+  <remote name="nyxalune" fetch="https://github.com/nyxalune" />
+
+  <!-- Drop ROM-provided hardware/nothing if present, we use Evolution's (has nt-fwk + Glyph) -->
+  <remove-project name="LineageOS/android_hardware_nothing" optional="true" />
+
+  <!-- Nothing Phone (1) / Spacewar -->
+  <project path="device/nothing/Spacewar" name="device_nothing_Spacewar" remote="evox-devices" revision="cnb" />
+  <project path="vendor/nothing/Spacewar" name="vendor_nothing_Spacewar" remote="nyxalune" revision="cnb" />
+  <project path="kernel/nothing/sm7325" name="kernel_nothing_sm7325" remote="evox-devices" revision="cnb" />
+  <project path="hardware/nothing" name="hardware_nothing" remote="evox-devices" revision="cnb" />
+
+</manifest>
